@@ -1,0 +1,135 @@
+{
+  "topics": {
+    "divide_conquer": {
+      "title": "Divide y Vencerás",
+      "explanation": "El diseño de algoritmos 'Divide y Vencerás' consiste en descomponer un problema complejo en subproblemas más pequeños del mismo tipo, resolverlos de forma independiente (usualmente con recursividad) y luego combinar sus soluciones para obtener la solución al problema original. Sus 3 fases son: Dividir, Conquistar y Combinar."
+    },
+    "shell_sort": {
+      "title": "Ordenación Shell",
+      "explanation": "Aunque a menudo se estudia junto a métodos avanzados, Shell Sort es una generalización del ordenamiento por inserción. Permite el intercambio de elementos muy separados. La idea es organizar la lista de elementos para que, tomando los elementos separados por un 'gap' (brecha), se obtenga una secuencia ordenada. El gap se reduce progresivamente hasta 1.",
+      "complexity": "Complejidad: Peor caso O(n²), Mejor caso O(n log n)."
+    },
+    "quick_sort": {
+      "title": "Ordenación Rápida (Quick Sort)",
+      "explanation": "Es el ejemplo por excelencia de 'Divide y Vencerás'. Selecciona un elemento llamado 'pivote' y reorganiza la matriz, moviendo todos los elementos menores al pivote a su izquierda y los mayores a su derecha. Luego ordena recursivamente las sub-listas.",
+      "complexity": "Complejidad: Peor caso O(n²), Promedio y Mejor caso O(n log n)."
+    },
+    "merge_sort": {
+      "title": "Ordenación por Mezcla (Merge Sort)",
+      "explanation": "Un algoritmo clásico de 'Divide y Vencerás'. Divide recursivamente el arreglo en dos mitades hasta que cada sub-arreglo tiene un solo elemento (lo cual está ordenado por definición). Luego, 'mezcla' (merge) repetidamente las sub-listas ordenadas para producir sub-listas nuevas y ordenadas hasta completar el arreglo.",
+      "complexity": "Complejidad: O(n log n) en todos los casos. Requiere memoria adicional O(n)."
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "divide_conquer",
+      "question": "¿Cuáles son las tres fases del diseño Divide y Vencerás?",
+      "options": [
+        "Partir, Mezclar, Optimizar",
+        "Dividir, Conquistar, Combinar",
+        "Agrupar, Ordenar, Mostrar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "topic": "shell_sort",
+      "question": "¿Cuál es la característica principal de la Ordenación Shell?",
+      "options": [
+        "Utiliza un pivote para dividir el arreglo en dos.",
+        "Compara y mueve elementos separados por un 'gap' o brecha.",
+        "Siempre tiene una complejidad temporal de O(n)."
+      ],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "topic": "quick_sort",
+      "question": "En el peor de los casos (por ejemplo, arreglo ya ordenado con pivote extremo), ¿cuál es la complejidad del Quick Sort?",
+      "options": [
+        "O(n log n)",
+        "O(n)",
+        "O(n²)"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 4,
+      "topic": "quick_sort",
+      "question": "¿Qué rol cumple el 'pivote' en Quick Sort?",
+      "options": [
+        "Es un elemento de referencia para particionar el arreglo.",
+        "Es la distancia o brecha entre los elementos a comparar.",
+        "Es el punto medio exacto del arreglo original."
+      ],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "topic": "merge_sort",
+      "question": "¿Cuál es la complejidad de tiempo de Merge Sort en el peor de los casos?",
+      "options": [
+        "O(n²)",
+        "O(n log n)",
+        "O(n)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "topic": "merge_sort",
+      "question": "¿Cuál es la principal desventaja de Merge Sort frente a Quick Sort?",
+      "options": [
+        "Merge Sort siempre es más lento en la práctica.",
+        "Merge Sort no usa la técnica Divide y Vencerás.",
+        "Merge Sort requiere espacio adicional en memoria (O(n)) para realizar la mezcla."
+      ],
+      "correct": 2
+    },
+    {
+      "id": 7,
+      "topic": "divide_conquer",
+      "question": "En la técnica 'Divide y Vencerás', ¿qué sucede cuando los subproblemas son lo suficientemente pequeños?",
+      "options": [
+        "Se resuelven de forma directa (casos base).",
+        "Se dividen infinitamente.",
+        "Se descartan y no se procesan."
+      ],
+      "correct": 0
+    },
+    {
+      "id": 8,
+      "topic": "shell_sort",
+      "question": "¿Qué algoritmo clásico es optimizado directamente por Shell Sort al usar 'gaps'?",
+      "options": [
+        "Selection Sort (Selección)",
+        "Bubble Sort (Burbuja)",
+        "Insertion Sort (Inserción)"
+      ],
+      "correct": 2
+    },
+    {
+      "id": 9,
+      "topic": "quick_sort",
+      "question": "¿Cuál de las siguientes estrategias puede ayudar a evitar el peor caso en Quick Sort?",
+      "options": [
+        "Aumentar el número de bucles.",
+        "Elegir el pivote de manera aleatoria o usando la mediana de tres.",
+        "Evitar el uso de recursividad y usar sólo bucles while."
+      ],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "topic": "merge_sort",
+      "question": "Durante la fase de 'Combinar' en Merge Sort, ¿qué tarea se realiza?",
+      "options": [
+        "Se selecciona un pivote para la siguiente ronda.",
+        "Se toman dos sub-arreglos que ya están ordenados y se unen en un solo arreglo ordenado.",
+        "Se reduce la brecha (gap) a la mitad."
+      ],
+      "correct": 1
+    }
+  ]
+}
